@@ -1,0 +1,14 @@
+CREATE DATABASE IF NOT EXISTS course_db;
+USE course_db;
+
+CREATE TABLE courses (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  title VARCHAR(255) NOT NULL,
+  description TEXT,
+  coverimage VARCHAR(500),
+  instructor VARCHAR(255),
+  category VARCHAR(100),
+  rating DECIMAL(3,1) DEFAULT 0.0,
+  price DECIMAL(10,2) DEFAULT 0.00,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
